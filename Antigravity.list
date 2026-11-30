@@ -1,0 +1,27 @@
+ # 1. Antigravity 官方与后台核心接口
+  - DOMAIN-SUFFIX,antigravity.google,AI-Proxy
+  - DOMAIN-SUFFIX,antigravity.google.com,AI-Proxy
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,AI-Proxy
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,AI-Proxy
+  - DOMAIN-KEYWORD,cloudcode-pa,AI-Proxy
+  - DOMAIN-SUFFIX,aicode.googleapis.com,AI-Proxy
+
+  # 2. Gemini / Vertex AI 模型与扩展接口
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,AI-Proxy
+  - DOMAIN-SUFFIX,aiplatform.googleapis.com,AI-Proxy
+  - DOMAIN,ai.google.dev,AI-Proxy
+  - DOMAIN-SUFFIX,deepmind.google,AI-Proxy
+  - DOMAIN-SUFFIX,labs.google,AI-Proxy
+
+  # 3. Google 账号登录与更新下载（如全局规则已覆盖 Google 可省略）
+  - DOMAIN,accounts.google.com,AI-Proxy
+  - DOMAIN,oauth2.googleapis.com,AI-Proxy
+  - DOMAIN,www.googleapis.com,AI-Proxy
+  - DOMAIN,edgedl.me.gvt1.com,AI-Proxy
+  - DOMAIN,storage.googleapis.com,AI-Proxy
+
+  # 4. Windows 进程定向规则（需开启 TUN 模式生效，防止后台服务绕过系统代理）
+  - PROCESS-NAME,Antigravity.exe,AI-Proxy
+  - PROCESS-NAME,language_server_windows_x64.exe,AI-Proxy
+  - PROCESS-NAME,language_server.exe,AI-Proxy
+  - PROCESS-NAME,agy.exe,AI-Proxy
